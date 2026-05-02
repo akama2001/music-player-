@@ -1,0 +1,40 @@
+File size: 68579 bytes
+Has UTF-8 BOM: True
+First 100 bytes (hex): 2222220d0a20202d0d0a2222220d0a696d706f7274207379730d0a696d706f7274206f730d0a696d706f7274206d6174680d0a66726f6d20706174686c696220696d706f727420506174680d0a66726f6d20747970696e6720696d706f7274204f707469
+First 100 bytes (repr): b'"""\r\n  -\r\n"""\r\nimport sys\r\nimport os\r\nimport math\r\nfrom pathlib import Path\r\nfrom typing import Opti'
+
+
+Successfully decoded as utf-8!
+First 200 chars: """
+  -
+"""
+import sys
+import os
+import math
+from pathlib import Path
+from typing import Optional
+
+from PyQt5.QtWidgets import (
+    QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLay
+
+
+--- Trying to fix double-encoding ---
+Read as UTF-8 successfully
+Converted 68576 bytes, failed on 0 chars
+SUCCESS! Fixed text decoded as UTF-8
+First 300 chars:
+"""
+  -
+"""
+import sys
+import os
+import math
+from pathlib import Path
+from typing import Optional
+
+from PyQt5.QtWidgets import (
+    QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
+    QPushButton, QSlider, QLabel, QListWidget, QListWidgetItem,
+    QSystemTrayIcon, QMenu, Q
+
+*** File saved with correct encoding! ***
